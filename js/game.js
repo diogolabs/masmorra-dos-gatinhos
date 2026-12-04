@@ -217,6 +217,7 @@ function askQuestion(cfg){return new Promise(resolve=>{
     <div class="q-head"><span class="q-kind">${esc(cfg.title)}</span><span class="tag">${esc(q.tag)} · ${esc(q.skill)}</span></div>
     ${dots}${cfg.intro?`<p class="intro">${esc(cfg.intro)}</p>`:''}
     <div class="q-text">${esc(q.q)}</div>
+    ${q.svg?`<div class="q-fig">${q.svg}</div>`:''}
     <div class="opts">${q.opts.map((o,i)=>`<button class="opt" data-i="${i}"><kbd>${i+1}</kbd><span>${esc(o)}</span></button>`).join('')}</div>
     <div class="hint-txt" id="hintTxt" hidden></div>
     <div class="q-foot">${cfg.hint?`<button class="btn ghost" id="hintBtn" ${SV.hints<1?'disabled':''}>Usar dica (${SV.hints}) <small>tira 2 erradas</small></button>`:`<span class="muted">${cfg.noHintMsg||'Sem dicas aqui.'}</span>`}<span>Sequência: <b>${streak}</b>${streak>=2?` · bônus +${Math.min(streak,10)*10}% XP`:''}</span></div>

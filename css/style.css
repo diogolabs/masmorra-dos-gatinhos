@@ -76,6 +76,8 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .tag{font-family:var(--display);font-size:.8rem;background:var(--stone-2);border:2px solid var(--edge);padding:2px 8px;color:var(--muted)}
 .intro{color:var(--muted);font-style:italic}
 .q-text{font-size:1.3rem;font-weight:700;white-space:pre-line;background:#2b2018;color:#f6e9cc;border:3px solid var(--edge);box-shadow:inset 0 0 0 3px #4a3626;padding:14px 16px;line-height:1.4;overflow-wrap:anywhere}
+.q-fig{display:flex;justify-content:center;align-items:center;background:#1e1915;border:3px solid var(--edge);padding:10px}
+.q-fig svg{max-width:100%;height:auto;display:block}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .opt{display:flex;align-items:center;gap:10px;text-align:left;font-family:var(--body);font-weight:700;font-size:1.15rem;background:var(--stone-2);border:3px solid var(--edge);box-shadow:inset 3px 3px 0 rgba(255,255,255,.1),inset -3px -3px 0 rgba(0,0,0,.35);padding:12px;min-height:56px}
 .opt:hover:not(:disabled){background:var(--stone-3)}

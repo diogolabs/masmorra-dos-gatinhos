@@ -43,7 +43,7 @@ for (const [id, C] of Object.entries(COURSES)) {
   for (const g of C.G) for (let i = 0; i < N; i++) {
     const q = g.fn();
     const ok = q.opts.length === 4 && new Set(q.opts).size === 4 && q.opts.includes(q.a)
-      && !/NaN|undefined|Infinity/.test(q.q + q.opts.join() + q.exp) && q.hint && q.exp;
+      && !/NaN|undefined|Infinity/.test(q.q + (q.svg || '') + q.opts.join() + q.exp) && q.hint && q.exp;
     if (!ok) fail(`${tag} ${g.skill}`, q);
   }
   // sorteio completo: todos os modos, etapas e períodos
